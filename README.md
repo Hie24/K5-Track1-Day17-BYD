@@ -134,19 +134,45 @@ Khi được hỏi “nếu không tìm được”, P02 dự đoán sẽ bỏ t
 
 **Diễn giải:** Có thói quen chủ động rà soát; không mặc định người học chỉ lưu mà không tổ chức. Khó hiểu ghi tắt là hướng hỏi mới về ngữ cảnh, chưa đủ gắn hậu quả với A hoặc B. Lời gợi nhãn “lost context” của interviewer không được dùng thay bằng chứng người tham gia.
 
-### 2.9. Tổng hợp hai người và hướng điều tra tiếp
+### 2.9. Gom insight — Bảng chung của hai thành viên
 
-| Vấn đề | Kết quả hiện có | Quyết định |
-| --- | --- | --- |
-| Hành vi chung | Cả hai lưu đầu việc và tìm/mở lại ghi chú thủ công; cách rà soát khác nhau | Có điểm chung về hành vi, chưa đủ kết luận cùng một pain |
-| Giả thuyết A | P01 có lần nhớ muộn và mất công tìm; P02 chưa có sự kiện hậu quả tương ứng | Tiếp tục kiểm tra, chưa suy rộng |
-| Giả thuyết B | P01 có bài đã được nhắc nhưng vẫn thiếu thời gian; P02 chưa có sự kiện về ưu tiên/khối lượng việc | Giữ như nguyên nhân cạnh tranh |
-| Hiểu lại nội dung | P02 nói có ghi sai/tắt khó hiểu; chưa có sự kiện cụ thể và cách xử lý | Bổ sung probe, chưa coi là pain được kiểm chứng |
-| Mức độ quan trọng | P01 có ảnh hưởng phối hợp/review; P02 chưa có hậu quả thực tế | Chưa xác định mức phổ biến hoặc mức ảnh hưởng tương đối |
+Bảng tổng hợp hai chi tiết từ lượt phỏng vấn của từng thành viên. Cột “nói hoặc làm” chỉ chép lời người tham gia từ transcript; cột “hiểu” là diễn giải sơ bộ của nhóm. Các câu trích chưa được nghe đối chiếu độc lập với âm thanh trong lần biên tập này.
 
-**Kết luận:** Chưa tuyên bố problem hoặc solution đã được validated. Giữ A/B, hỏi thêm khả năng hiểu lại ghi chú và cách theo dõi hạn. Lượt tiếp theo cần theo một việc trọn vẹn, tìm cả trường hợp làm tốt và tách thời gian tìm/lập kế hoạch/thực hiện. Chỉ liên hệ hoặc thử prototype khi người tham gia đã đồng ý phù hợp.
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm: ủng hộ / bác bỏ / chưa rõ |
+| --- | --- | --- | --- |
+| Nguyễn Đức Hiếu — 2A202603772 | P01 Q5: “Sau khi đóng ghi chú thì mình lại không nhớ lại các việc đó cho đến lúc bạn hỏi”. | Việc đã được ghi nhưng không được nhớ lại theo kế hoạch trong lần khảo sát; cần hiểu bước chuyển từ ghi nhận sang theo dõi. | **Ủng hộ A trong sự kiện này**; chưa chứng minh cấu trúc ghi chú là nguyên nhân duy nhất. |
+| Nguyễn Đức Hiếu — 2A202603772 | P01 Q10: “Lần đó mình nhớ việc và biết deadline nhưng đã tính thiếu mất thời gian cần làm”. | Có thể trễ hạn dù đã nhận biết việc; ước lượng thời gian là cách giải thích cạnh tranh với quên việc. | **Ủng hộ B** trong lần lập trình; bác bỏ cách giải thích rằng mọi lần trễ hạn đều do quên, không bác bỏ A ở sự kiện khảo sát. |
+| Vũ Đức Minh — 2A202603673 | P02 Q7: “Trong buổi học khi vừa nghe cô nói vừa ghi lại thì có thể ghi nhầm, ghi sai hoặc ghi tắt, dẫn đến lúc đọc lại không hiểu mình đã ghi gì”. | Khả năng hiểu lại nội dung có thể là rào cản khác với việc nhận biết đầu việc; cần hỏi một lần cụ thể và hậu quả. | **Chưa rõ đối với A/B**; gợi hướng điều tra ngữ cảnh, chưa có sự kiện hậu quả để xác nhận pain. |
+| Vũ Đức Minh — 2A202603673 | P02 Q2: “Mình chỉ tìm lại công việc trong ghi chú bằng cách thủ công là vào ứng dụng ghi chú rồi lướt xem những chữ cái đầu tiên để nhận biết ghi chú cần tìm và bấm vào”. | Cách tìm hiện tại dựa vào việc nhận ra nội dung; chưa biết thao tác này nhanh, chậm hoặc có ảnh hưởng đáng kể không. | **Chưa rõ đối với A/B**; xác nhận cách tìm, chưa xác nhận khó khăn hay chi phí. |
 
-### 2.10. Solution Parking Lot
+### 2.10. Đối chiếu với giả thuyết — Bốn câu trả lời của nhóm
+
+**1. Tình huống, hành vi hay cách xoay xở tạm nào lặp lại ở hai người trở lên?** Cả P01 và P02 đều lưu đầu việc trong ghi chú và tự tìm/mở lại thông tin: P01 tìm qua chat rồi Keep; P02 lướt chữ đầu trong ứng dụng ghi chú. Đây là điểm chung về hành vi, chưa đủ kết luận cùng một pain. Chỉ P01 kể chi phí tìm khoảng 15 phút và ảnh hưởng phối hợp; P02 chưa nêu thời gian tìm. Hai lần cần người nhắc trong hai tuần là hai sự kiện của P01, không phải số người gặp vấn đề.
+
+**2. Giả thuyết nào có bằng chứng ủng hộ, bị bác bỏ hoặc chưa được nhắc tới?** A có evidence từ lần khảo sát của P01: đã ghi nhưng không nhớ kịp kế hoạch, được đồng đội nhắc mới quay lại. B có evidence từ bài lập trình của P01: đã biết việc/hạn nhưng ước lượng thiếu thời gian. Chưa bác bỏ hoàn toàn A hoặc B; không áp dụng A cho mọi lần muộn. P02 chưa kể sự kiện đủ để phân biệt A/B; khó hiểu ghi tắt là hướng mới, không phải bằng chứng xác nhận B hoặc hậu quả do thiếu deadline. Chưa có evidence cho việc người dùng cần AI, muốn tự động xử lý mỗi tối hoặc chấp nhận hệ thống suy đoán thời hạn.
+
+**3. Có điều gì bất ngờ, ngoài giả thuyết ban đầu?** P01 vẫn nộp đúng deadline nhưng phải dời lịch ôn, làm đồng đội chờ và giảm thời gian review, nên outcome cần xem cả phối hợp và làm đúng kế hoạch. P02 có thói quen rà soát trước khi ngủ và ghi bổ sung trong ngày, làm yếu giả định mọi người chỉ lưu mà không tổ chức; đồng thời việc đọc lại không hiểu ghi tắt mở thêm hướng ngữ cảnh. Không tính 5–10 phút lập kế hoạch của P02 thành thời gian tìm bị lãng phí.
+
+**4. Điều gì còn là giả định, cần hỏi thêm hoặc thử ở ngày 19?** Cần hiểu vì sao P01 chuyển một số việc sang Calendar nhưng bỏ qua việc khác; cách mới có duy trì và cải thiện kết quả qua nhiều lần không. Với P02, cần chọn một ghi chú cụ thể, theo từ lúc viết đến kết quả, làm rõ một lần không hiểu nội dung, cách khôi phục thông tin, thời gian và hậu quả thật. Cần phân biệt tìm/lập kế hoạch/thực hiện, tìm trường hợp cách hiện tại đã đủ tốt và kiểm tra mức phổ biến ở người khác. Nếu thử prototype, quan sát hành vi thực hiện và kết quả thay vì chỉ hỏi thích hay sẽ dùng; xin phép riêng việc liên hệ/tham gia tiếp.
+
+### 2.11. Insight Summary của nhóm
+
+Ba insight dưới đây giữ phạm vi theo dữ liệu hiện có, chưa phải kết luận phổ biến cho mọi người học.
+
+1. **Ở tình huống khảo sát của P01, ghi nhận công việc chưa bảo đảm người dùng nhớ lại và thực hiện theo kế hoạch.** Bằng chứng từ bảng: “Sau khi đóng ghi chú thì mình lại không nhớ lại các việc đó cho đến lúc bạn hỏi” (P01 Q5).
+2. **Ở tình huống lập trình của P01, nhận biết việc và deadline vẫn chưa đủ để hoàn thành đúng hạn khi ước lượng thiếu thời gian.** Bằng chứng từ bảng: “Lần đó mình nhớ việc và biết deadline nhưng đã tính thiếu mất thời gian cần làm” (P01 Q10).
+3. **Lời kể của P02 gợi rằng hiểu lại nội dung đã ghi là một rào cản cần kiểm tra riêng, bên cạnh việc nhận biết đầu việc.** Bằng chứng từ bảng: “Trong buổi học khi vừa nghe cô nói vừa ghi lại thì có thể ghi nhầm, ghi sai hoặc ghi tắt, dẫn đến lúc đọc lại không hiểu mình đã ghi gì” (P02 Q7); đây là lời kể chung, chưa có hậu quả cụ thể.
+
+**Giả thuyết của nhóm: chưa đủ bằng chứng để kết luận chung.** A và B đều có sự kiện ủng hộ ở P01, nhưng P02 chưa cung cấp sự kiện hậu quả tương ứng; chưa xác định nguyên nhân chính, mức phổ biến hoặc sự phù hợp của solution AI.
+
+**Ẩn số còn lại:**
+
+- Vì sao một đầu việc được chuyển sang công cụ theo dõi, còn việc khác không; cách xử lý có được duy trì không.
+- Việc khó hiểu ghi tắt của P02 thực sự xảy ra thế nào, có gây chi phí/hậu quả và có lặp lại không.
+- A, B và vấn đề ngữ cảnh ảnh hưởng tương đối ra sao; cải thiện nhận biết việc có cải thiện thực hiện hay không.
+- Cách hiện tại đã đủ tốt với những ai; điều gì cần kiểm tiếp bằng hành vi thực tế ở ngày 19.
+
+### 2.12. Solution Parking Lot
 
 Các hướng được giữ lại để xem xét sau evidence, chưa chọn xây dựng và không trình bày cho interviewee trong problem interview:
 
@@ -244,3 +270,4 @@ Tóm tắt câu chuyện và hỏi người tham gia có cần sửa/bổ sung k
 | Người dùng / phạm vi xác định | AI hỗ trợ gì? | Điểm sai, hời hợt hoặc giới hạn | Cách xử lý trong báo cáo / việc cần tự xác nhận |
 | --- | --- | --- | --- |
 | Người tổng hợp repo BYD trong phiên làm việc này; chưa có log tách riêng từng thành viên cho mọi chặng | ChatGPT/Codex hỗ trợ diễn đạt capability, chuỗi giả thuyết, JTBD, evidence map và hướng giải quyết | Bản nháp chỉ là suy luận; không thay thế suy luận cá nhân hoặc quyết định nhóm | Giữ A/B và điều kiện bác bỏ; tách output/outcome; không tuyên bố validated. Nhóm cần xác nhận người dùng AI theo từng phần trước nộp |
+| Người tổng hợp báo cáo từ hai lượt Hiếu/Minh | Codex hỗ trợ tổ chức bảng gom insight, bốn câu đối chiếu và Insight Summary | Lời kể chung của P02 chưa có sự kiện hậu quả; AI chưa nghe đối chiếu âm thanh độc lập | Kiểm tra trích dẫn với transcript, tách nguyên văn/diễn giải, giữ phạm vi từng sự kiện và nêu rõ ẩn số cần kiểm tiếp |
