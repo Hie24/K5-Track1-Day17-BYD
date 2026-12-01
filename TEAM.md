@@ -6,4 +6,5 @@ Mỗi thành viên một dòng. Thêm dòng cho đủ cả nhóm và dùng đún
 
 | Họ tên | Mã học viên |
 | --- | --- |
-| [CẦN ĐIỀN: Họ tên] | [CẦN ĐIỀN: Mã học viên] |
+| Nguyễn Đức Hiếu | 2A202603772 |
+| Vũ Đức Minh | 2A202603673 |
