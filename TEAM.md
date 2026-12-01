@@ -2,7 +2,7 @@
 
 **Repo:** K5-Track1-Day17-BYD
 
-Mỗi thành viên một dòng. Thêm dòng cho đủ cả nhóm và dùng đúng mã học viên để đặt tên file trong `interview/`.
+**Số thành viên:** 2
 
 | Họ tên | Mã học viên |
 | --- | --- |

@@ -1,0 +1,37 @@
+**Người hỏi (Đại diện nhóm Bid):** Chào bạn, bên mình là nhóm Bid[1]. Chúng mình đang muốn khảo sát về cách mọi người đang sử dụng ghi chú và tận dụng nó để đưa thành các đầu việc trong ngày cho bản thân[1]. Bạn có thể chia sẻ lần gần nhất bạn ghi chú lại thông tin về một công việc học tập hay dự án cần thực hiện không[1]?
+
+**Người trả lời:** Lần gần nhất chắc là cách đây hai ngày[1]. Trước khi đi ngủ, mình có ghi chú (take note) ra những việc cần làm cho ngày hôm sau[1].
+
+**Người hỏi:** Sau khi ghi chú xong thì bạn tìm lại những việc đó như thế nào, mất bao lâu và có phương pháp nào để tìm lại nhanh nhất không[2]?
+
+**Người trả lời:** Mình chỉ tìm lại công việc trong ghi chú bằng cách thủ công là vào ứng dụng ghi chú rồi lướt xem những chữ cái đầu tiên để nhận biết ghi chú cần tìm và bấm vào[2].
+
+**Người hỏi:** Trong quá trình ghi chú nhiều thông tin như vậy, nếu không tìm ra hoặc tìm ra muộn thì chuyện gì sẽ xảy ra, và việc quên đầu việc có ảnh hưởng đến bạn hay ai khác không[3]?
+
+**Người trả lời:** Nếu tìm hoài không ra thì chắc chắn mình sẽ bỏ luôn không tìm nữa, sau đó tự nhớ lại trong đầu xem đó là việc gì[3]. Ảnh hưởng lớn nhất là tới chính bản thân mình vì không tìm được đầu việc thì không hoàn thành được công việc thôi[3].
+
+**(Đoạn thảo luận kỹ thuật nhỏ):** Người hỏi trao đổi về trường hợp quên hẳn việc đã ghi đến khi người khác hỏi lại, sau đó hai bên thống nhất bỏ qua câu hỏi bị lặp[4].
+
+**Người hỏi:** Bạn lên kế hoạch khá đều đặn mỗi ngày, vậy thường bạn thực hiện vào lúc nào và lên kế hoạch trước cho bao lâu[5]?
+
+**Người trả lời:** Thường trước khi đi ngủ, mình sẽ dành tầm **5 đến 10 phút** để nghĩ trong đầu và take note những việc cần làm cho ngày hôm sau khi lên lớp[5].
+
+**Người hỏi:** Lên kế hoạch cuối ngày như vậy thì bạn có chắc chắn recall (nhớ lại) được hết mọi việc không[6]?
+
+**Người trả lời:** Đôi lúc trong ngày nếu nhớ ra việc cần làm cho ngày mai thì mình cũng sẽ ghi lại ngay vào ghi chú, chứ không nhất định phải đợi đến buổi tối trước khi đi ngủ[6].
+
+**Người hỏi:** Bạn có thể mở cho mình xem một số ghi chú gần đây nhất không[6]?
+
+**Người trả lời:** Trong ghi chú của mình có những việc như: **nộp bài vào thứ Sáu tuần này**, những vấn đề chưa rõ trong quá trình build phase để hỏi leader, hoặc **sửa slide và gửi file trước buổi học**[7].
+
+**Người hỏi:** Có bao giờ bạn ghi xong nhưng khi đọc lại thì không hiểu lúc đó mình đã ghi gì không[7]?
+
+**Người trả lời:** Cũng có[8]. Trong buổi học khi vừa nghe cô nói vừa ghi lại thì có thể ghi nhầm, ghi sai hoặc ghi tắt, dẫn đến lúc đọc lại không hiểu mình đã ghi gì[8].
+
+**Người hỏi:** Tức là bị rơi vào dạng **"lost context"** (mất ngữ cảnh) luôn đúng không[8]? Quan sát ghi chú thì thấy bạn cũng chưa ghi ngày giờ cụ thể, có phải bạn mặc định trong đầu thời gian hoàn thành nên không cần nốt vào[8]?
+
+**Người trả lời:** Đúng rồi, mình thường chỉ ghi các đầu việc chứ **ít khi ghi thời gian cụ thể** vào ghi chú[9]. Chỉ khi nào có những việc **rất gấp** thì mình mới nốt thời gian vào[9].
+
+**Người hỏi:** Cảm ơn bạn, đây sẽ là những thông tin rất quý giá để nhóm xây dựng sản phẩm trong các giai đoạn tiếp theo[9].
+
+**Người trả lời:** Cảm ơn bạn[9].
